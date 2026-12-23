@@ -1,0 +1,2 @@
+// Type declarations for free-cad.js
+export function buildFreeCAD(program: { parts: { name: string; color: string; ops: any[]; printFace?: string; refs?: string[] }[] }, oc: any, assembly: any, onProgress?: (label: string, done: number, total: number) => void): Output;

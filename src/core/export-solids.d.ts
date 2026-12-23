@@ -1,0 +1,2 @@
+// Type declarations for export-solids.js
+export function exportSolids(parts: { shape: any; name: string; stepName?: string; color: string; printFace?: string }[], oc: any, own: (s: any) => any): Output;

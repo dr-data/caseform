@@ -1,0 +1,2 @@
+// Type declarations for reinforcement.js
+export function reinforce(d: Design, board: Part, components: Part[]): { gussets: { part: string; x: number; y: number; z: number; dx: number; dy: number; run: number; width: number; rise: number; direction: number; box: [number, number, number][] }[]; rails: { part: string; box: [number, number, number][] }[]; rootCount: number };

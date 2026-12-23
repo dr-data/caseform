@@ -1,0 +1,6 @@
+// Type declarations for hidden-joints.js
+export const snapRanges: { width: [number, number]; engagement: [number, number] };
+export function portVolume(p: Port, d: Design): [number, number, number][];
+export function wallBox(site: { face: string; edge: number; t: number }, r0: number, r1: number, width: number, z0: number, z1: number): [number, number, number][];
+export function hiddenLayouts(d: Design, board: Part, profile: Profile, components: Part[]): { key: string; kind: string; label: string; sites: any[]; z: number; length: number; width: number; back: number; front: number; peak: number; engagement: number; rootRadius: number; fit: number; envelope: [number, number, number][]; lugs: any[]; ranges: any }[];
+export function describeLayout(j: any): { id: string; method: string; top: string; bottom: string; service: string; holes?: any[]; sites?: any[]; size?: string; headPocketDiameter?: number; headPocketDepth?: number; pilotDepth?: number; armLength?: number; armWidth?: number; engagement?: number; ranges?: any };

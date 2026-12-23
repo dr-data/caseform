@@ -1,0 +1,6 @@
+// Type declarations for free-design.js
+export const instructions: string;
+export function stepFacts(model: Model, board: Part, profile: Profile): { unit: string; assembly: [number, number, number][]; board: { id: string; bounds: [number, number, number][]; topLoops: [number, number][][]; bottomLoops: [number, number][][] }; holes: { id: string; x: number; y: number; d: number }[]; parts: { id: string; name: string; bounds: [number, number, number][]; projectedExtremesXY_XZ_YZ: [number, number][][] }[] };
+export function manualConstraints(state: { ports: Port[]; mounts: Mount[]; cfg: Config; manualParams: string[] }): { ports: (Port & { enabled: boolean })[]; mounts: (Mount & { enabled: boolean })[]; shell: Record<string, number | string | undefined> };
+export function checkReply(reply: { message?: string; parts?: any[]; tray?: any; lid?: any }, ids: Set<string>, constraints: any): { parts: { name: string; color: string; ops: any[]; printFace: string }[] } | null;
+export function askFree(cfg: any, data: any, images: string[], signal: AbortSignal): Promise<any>;
